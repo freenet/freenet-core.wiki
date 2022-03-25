@@ -1,5 +1,3 @@
-### Relationship to "Fred"
-
 "Fred" is the software commonly known as Freenet, which Ian Clarke and other volunteers created in 2000 and have continually maintained since then.
 
 Locutus will be a general-purpose, cryptographically secure, decentralized, distributed computation and communication platform.
