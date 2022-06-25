@@ -1,15 +1,30 @@
 # What is Locutus? 
 
-Locutus is a global decentralized key-value store, in which keys are cryptographic contracts which specific what values are permissible, and the conditions under which those values can be updated. Values are also known as a contract's "state".
+Locutus is a global, decentralized key-value store. The values in the store are arbitrary blocks of data, called the contract's "state." The keys are cryptographic contracts that specify what state is permissible and how the
+state can be modified over time.
 
-Locutus is a peer-to-peer network, data is stored on a distributed fashion across peers participating in the network, there are no servers.
+Locutus is a true peer-to-peer network, data is stored in a distributed fashion across all the peers participating in the network.
 
-Applications on Locutus can be built in any language supported by web browsers, including JavaScript and WebAssembly, and tools like React. 
-
-These applications are distributed on Locutus, and can get, put, and update contracts through a websocket connection to the local Locutus peer.
+Applications on Locutus can be built in any language that is supported by web browsers, such as JavaScript and WebAssembly. These applications are distributed over Locutus and can access, put, and update contracts through a websocket connection to the local Locutus peer.
 
 # Writing a Contract
 
-We use webassembly for contracts, which means contracts can be implemented in
-any language that compiles to webassembly. Contracts consist of the webassembly
-code, and it's "parameters", which is arbitrary data packaged with the contract.
+Locutus contracts can be written in any language that compiles to webassembly. This includes [Rust](https://www.rust-lang.org/), [TypeScript](https://www.typescriptlang.org/), and [AssemblyScript](https://www.assemblyscript.org/), among many others.
+
+A contract consists of the webassembly code itself and its "parameters," which are additional data like cryptographic keys. This makes it easy to configure contracts without having to recompile them.
+
+A contract can be retrieved using a key, which is a cryptographic hash derived from the contract's webassembly code together with it's parameters.
+
+# Writing an Application
+
+Creating a decentralized application on Locutus is very similar to creating
+a normal web application. You can use familiar frameworks like React, Bootstrap, Angular, Vue.js, and so on.
+
+The main difference is that instead of connecting to a REST API running on a server, the app connects to the Locutus peer running on the local computer through a [WebSocket](https://en.wikipedia.org/wiki/WebSocket) connection.
+
+Through this the application can:
+
+* Create new contracts and their associated state
+* Retrieve contracts and their state
+* Modify contract state when permitted by the contract
+
