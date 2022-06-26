@@ -1,6 +1,6 @@
 # What is Locutus? 
 
-Locutus is a global, decentralized key-value store. The values in the store are arbitrary blocks of data, called the contract's "state." The keys are cryptographic contracts that specify what state is permissible and how the
+The heart of Locutus is a global, decentralized key-value store. The values in the store are arbitrary blocks of data, called the contract's "state." The keys are cryptographic contracts that specify what state is permissible and how the
 state can be modified over time.
 
 Locutus is a true peer-to-peer network, data is stored in a distributed fashion across all the peers participating in the network.
@@ -15,6 +15,21 @@ A contract consists of the webassembly code itself and its "parameters," which a
 
 A contract can be retrieved using a key, which is a cryptographic hash derived from the contract's webassembly code together with it's parameters.
 
+# Small world routing
+
+* locations
+
+# Contract operations
+
+## Adding a new Contract
+
+A contract's desired location in the network is derived from the contract code
+and its parameters.
+
+## Retrieving a Contract
+
+## Updating a Contract
+
 # Writing an Application
 
 Creating a decentralized application on Locutus is very similar to creating
@@ -28,3 +43,12 @@ Through this the application can:
 * Retrieve contracts and their state
 * Modify contract state when permitted by the contract
 
+# How to use Contracts
+
+Contracts are designed to be extremely flexible. they can be used to create
+decentralized data-structures like hashmaps, inverted indices for keyword search, or efficient buffers for streaming audio and video.
+
+A contract must implement functions that do the following:
+
+* Verify that the contract state is valid for this contract and parameters
+* Verify that an update to a contract, a "delta", is valid
