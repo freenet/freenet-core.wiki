@@ -17,18 +17,12 @@ A contract can be retrieved using a key, which is a cryptographic hash derived f
 
 # Small world routing
 
-* locations
+Locutus peers self-organize into a [small-world network](https://en.wikipedia.org/wiki/Small-world_routing) to allow contracts to be found in a fast,
+scalable, and decentralized way.
 
-# Contract operations
-
-## Adding a new Contract
-
-A contract's desired location in the network is derived from the contract code
-and its parameters.
-
-## Retrieving a Contract
-
-## Updating a Contract
+Every peer in Locutus is assigned a number between 0 and 1 when it first joins
+the network, this is the peer's "location". Note that these locations exist on
+a ring so location 0 and location 1 are the same.
 
 # Writing an Application
 
