@@ -1,7 +1,9 @@
 **When:** 11am-12pm Central time (4-5pm UTC) on Thursday, July 7th 2022
 
-**Where:** Zoom - [link](https://us04web.zoom.us/j/73794420649?pwd=YX0hqSUCpvQZ0nX7Oi-jcQyc2m8ZQX.1), *Meeting ID*: 737 9442 0649
-Passcode: r7HzYE
+**Where:**
+ * https://us04web.zoom.us/j/73794420649?pwd=YX0hqSUCpvQZ0nX7Oi-jcQyc2m8ZQX.1
+ * Meeting ID: 737 9442 0649
+ * Passcode: r7HzYE
 
 Ian Clarke will provide an overview of Locutus, a discussion of current architectural questions, and will then open it up for questions and discussion. 
 
