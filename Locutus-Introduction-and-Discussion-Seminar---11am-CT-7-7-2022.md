@@ -7,6 +7,6 @@
 
 **Google Calendar:** [link](https://tinyurl.com/bdneev6b)
 
-Ian will provide an overview of Locutus, a discussion of current architectural questions, and will then open it up for questions and discussion. 
+@sanity will provide an overview of Locutus, a discussion of current architectural questions, and will then open it up for questions and discussion. 
 
 The discussion will be recorded for those who can't make it live.
