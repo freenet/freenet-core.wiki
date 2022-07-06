@@ -9,4 +9,4 @@
 
 Locutus (and Freenet) founder Ian Clarke will provide an overview of Locutus, and will then open it up for questions and discussion.
 
-The discussion will be recorded for those who can't make it live.
+Don't be late as the participant number is limited, the discussion will be recorded for those who can't make it live.
