@@ -11,4 +11,4 @@ Locutus (and Freenet) founder Ian Clarke will provide an overview of Locutus, an
 
 Don't be late as the participant number is limited, the discussion will be recorded for those who can't make it live.
 
-Learn more about Locutus [here](https://github.com/freenet/locutus).
+Learn more about Locutus [here](https://github.com/freenet/locutus), you can financially support Locutus with a [donation](https://freenetproject.org/pages/donate.html).
