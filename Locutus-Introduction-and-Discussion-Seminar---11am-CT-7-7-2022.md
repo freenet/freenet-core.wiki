@@ -1,4 +1,4 @@
-**When:** 11am-12pm Central time (4-5pm UTC) on Thursday, July 7th 2022
+The discussion took place on Thursday July 7th, thank you to everyone who participated!
 
 **Recording:** [YouTube](https://youtu.be/d31jmv5Tx5k)
 
