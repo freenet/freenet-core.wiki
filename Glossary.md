@@ -22,9 +22,15 @@ This is data associated with a contract that can be retrieved by [Applications](
 
 The contract state corresponds to the **Model** in the MVC architectural pattern.
 
+# Contract Parameters
+
+This is data that forms part of a contract; the contract's [location](#location) is determined by the code of the contract together with its parameters. Using object-oriented terminology, you could view a contract as a *class*, and a contract+parameters as an *instance* of that class.
+
 # Delta
 
 A delta represents a modification to some state - similar to a [diff](https://en.wikipedia.org/wiki/Diff) in source code. The exact format of a delta is determined by a contract. A contract will determine whether a delta is valid - perhaps by verifying it is signed by someone authorized to modify the contract state. A delta may be created in response to a [State Summary](#state-summary) as part of the [State Synchronization](#state-synchronization) mechanism.
+
+# Location
 
 # State
 
