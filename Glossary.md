@@ -32,6 +32,14 @@ A delta represents a modification to some state - similar to a [diff](https://en
 
 # Location
 
+Both [contracts](#contract) and [peers](#peer) have locations; this is a floating point number between 0 and 1, which lie on a ring so `0.0` and `1.0` are actually the same location. Distance between locations is measured as the shortest distance around the ring. So, for example, the distance between `0.1` and `0.9` is `0.2`.
+
+A contract's location is computed from `hash(hash(contract_code) + contract_parameters)`. A peer's location is determined when it joins the network in a way that makes it difficult for peers to choose their own locations (to mitigate against [Sybil attacks](https://en.wikipedia.org/wiki/Sybil_attack)).
+
+# Peer
+
+A peer is a computer running Locutus that participates in the peer-to-peer network. Anyone can run a Locutus peer.
+
 # State
 
 See [Contract State](#contract-state)
