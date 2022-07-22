@@ -38,7 +38,7 @@ A contract's location is computed from `hash(hash(contract_code) + contract_para
 
 # Peer
 
-A peer is a computer running Locutus that participates in the peer-to-peer network. Anyone can run a Locutus peer.
+A peer is a computer running Locutus that participates in the peer-to-peer network. Anyone can run a Locutus peer, and any user of Locutus is also a peer.
 
 # State
 
@@ -46,4 +46,8 @@ See [Contract State](#contract-state)
 
 # State Summary
 
+Given a contract state, this is a small piece of data that can be used to determine a [delta](#delta) between two contracts as part of the [state synchronization](#state-synchronization) mechanism. The format of a state summary is determined by the state's contract.
+
 # State Synchronization
+
+Given two valid states for a contract, the state synchronization mechanism allows the states to be efficiently *merged* over the network to ensure [eventual consistency](https://en.wikipedia.org/wiki/Eventual_consistency).
