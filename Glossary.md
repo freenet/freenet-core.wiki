@@ -18,9 +18,18 @@ In the MVC architectural pattern, a contract is the **Controller**.
 
 # Contract State
 
-This is data associated with a contract which can be retrieved by [Applications](#application) and [Components](#component).
+This is data associated with a contract that can be retrieved by [Applications](#application) and [Components](#component).
 
 The contract state corresponds to the **Model** in the MVC architectural pattern.
 
 # Delta
 
+A delta represents a modification to some state - similar to a [diff](https://en.wikipedia.org/wiki/Diff) in source code. The exact format of a delta is determined by a contract. A contract will determine whether a delta is valid - perhaps by verifying it is signed by someone authorized to modify the contract state. A delta may be created in response to a [State Summary](#state-summary) as part of the [State Synchronization](#state-synchronization) mechanism.
+
+# State
+
+See [Contract State](#contract-state)
+
+# State Summary
+
+# State Synchronization
