@@ -4,7 +4,7 @@ Software built on Locutus and distributed through Locutus. In the [model-view-co
 
 # Component
 
-A reusable software library that can be used by multiple [applications](#Application).
+A reusable software library that can be used by multiple [applications](#Application). Like an application, a component may use multiple contracts. 
 
 # Contract
 
