@@ -1,6 +1,6 @@
 # Application
 
-Software built on Locutus and distributed through Locutus. In the [model-view-controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) (MVC) architectural pattern, an application is the **View**. An application may include multiple [components](#component) and [contracts](#contract). Applications run in the browser and can be built with tools like React, TypeScript, Vue.js, etc.
+Software built on Locutus and distributed through Locutus. In the [model-view-controller](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) (MVC) architectural pattern, an application is the **View**. An application may use multiple [components](#component) and [contracts](#contract). Applications run in the browser and can be built with tools like React, TypeScript, Vue.js, etc.
 
 # Component
 
