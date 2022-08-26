@@ -5,7 +5,7 @@ state can be modified over time.
 
 Locutus is a true peer-to-peer network, data is stored in a distributed fashion across all the peers participating in the network.
 
-Applications on Locutus can be built in any language that is supported by web browsers, such as JavaScript and WebAssembly. These applications are distributed over Locutus and can access, put, and update contracts through a websocket connection to the local Locutus peer.
+Applications on Locutus can be built in any language that is supported by web browsers, including JavaScript and WebAssembly. These applications are distributed over Locutus and can create, retrieve, and update contracts through a websocket connection to the local Locutus peer.
 
 # Writing a Contract
 
@@ -21,8 +21,11 @@ Locutus peers self-organize into a [small-world network](https://en.wikipedia.or
 scalable, and decentralized way.
 
 Every peer in Locutus is assigned a number between 0 and 1 when it first joins
-the network, this is the peer's "location". Note that these locations exist on
-a ring so location 0 and location 1 are the same.
+the network, this is the peer's "location". The small world network topology
+ensures that peers with similar locations are more likely to be connected.
+
+Contracts also have a location, which is derived from the contract's key. Peers
+cache contracts close to their locations.
 
 # Writing an Application
 
@@ -46,3 +49,5 @@ A contract must implement functions that do the following:
 
 * Verify that the contract state is valid for this contract and parameters
 * Verify that an update to a contract, a "delta", is valid
+
+# Distributing your App on Locut
