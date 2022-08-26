@@ -1,5 +1,3 @@
-# Glossary
-
 ## Application
 
 Software that uses Locutus as a back-end. This includes native software distributed independenly of Locutus but which uses Locutus as a back-end, and [web applications](#web-application) that are distributed over Locutus and run in a web browser.
