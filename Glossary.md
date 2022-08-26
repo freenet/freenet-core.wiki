@@ -1,16 +1,8 @@
+# Glossary
+
 ## Application
 
-Software built on Locutus and distributed through Locutus. 
-
-Applications run in the browser and can be built with tools like React, TypeScript, and Vue.js.  An application may use multiple [components](#component) and [contracts](#contract).
-
-Applications are compressed and distributed via a [container contract](#container-contract).
-
-## Application Component
-
-Similar to an [application](#application) except designed to be a reusable library, so may not include an `index.html` file or other user interface.
-
-Like applications, components are made available through the [web proxy](#web-proxy), similar to how JavaScript libraries are distributed over a [CDN](https://cdnjs.com/). They can be imported by an application using the HTML `<script>` tag.
+Software that uses Locutus as a back-end. This includes native software distributed independenly of Locutus but which uses Locutus as a back-end, and [web applications](#web-application) that are distributed over Locutus and run in a web browser.
 
 ## Container Contract
 
@@ -57,6 +49,10 @@ Both [contracts](#contract) and [peers](#peer) have locations; this is a floatin
 
 A contract's location is computed from `hash(hash(contract_code) + contract_parameters)`. A peer's location is determined when it joins the network in a way that makes it difficult for peers to choose their own locations (to mitigate against [Sybil attacks](https://en.wikipedia.org/wiki/Sybil_attack)).
 
+## HTTP Gateway
+
+See [Web Proxy](#web-proxy).
+
 ## Peer
 
 A peer is a computer running Locutus that participates in the peer-to-peer network. Anyone can run a Locutus peer, and any user of Locutus is also a peer.
@@ -72,5 +68,19 @@ Given a contract state, this is a small piece of data that can be used to determ
 ## State Synchronization
 
 Given two valid states for a contract, the state synchronization mechanism allows the states to be efficiently *merged* over the network to ensure [eventual consistency](https://en.wikipedia.org/wiki/Eventual_consistency).
+
+## Web Application
+
+Software built on Locutus and distributed through Locutus.
+
+Applications run in the browser and can be built with tools like React, TypeScript, and Vue.js. An application may use multiple [components](#component) and [contracts](#contract).
+
+Applications are compressed and distributed via a [container contract](#container-contract).
+
+## Web Application Component
+
+Similar to a [web application](#web-application) except designed to be a reusable library, so may not include an `index.html` file or other user interface.
+
+Like applications, components are made available through the [web proxy](#web-proxy), similar to how JavaScript libraries are distributed over a [CDN](https://cdnjs.com/). They can be imported by an application using the HTML `<script>` tag.
 
 ## Web Proxy
