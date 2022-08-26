@@ -1,5 +1,3 @@
-# Glossary
-
 ## Application
 
 Software built on Locutus and distributed through Locutus. 
