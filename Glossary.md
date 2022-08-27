@@ -20,6 +20,8 @@ A contract is [WebAssembly code](#contract-code) with associated data like  the 
 
 ## Contract Code Id
 
+The hash of the WebAssembly contract code, this is useful internally to avoid storing multiple copies of the same code. This is combined with the [contract parameters](#contract-parameters) to create the [contract instance ID](#contract-instance-id).
+
 ## Contract Instance
 
 [Contract code](#contract-code) together with a specific set of [parameters](#contract-parameters). The relationship between a contract instance and its contract code is analagous to that between a [class](https://en.wikipedia.org/wiki/Class_(computer_programming)) and an [object](https://en.wikipedia.org/wiki/Object_(computer_science)) that's an instance of that class in object-oriented programming.
@@ -32,6 +34,8 @@ A unique identifier for a contract and a specific set of parameters generated fr
 let contract_code_id = hash(contract_code);
 let contract_instance_id = hash(contract_code_id + contract_parameters);
 ```
+
+This ID may be used to retrieve a contract instance via the [web proxy](#web-proxy). 
 
 ## Contract Parameters
 
