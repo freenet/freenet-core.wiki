@@ -1,6 +1,6 @@
 ## Application
 
-Software that uses Locutus as a back-end. This includes native software distributed independenly of Locutus but which uses Locutus as a back-end, and [web applications](#web-application) that are distributed over Locutus and run in a web browser.
+Software that uses Locutus as a back-end. This includes native software distributed independenly of Locutus but which uses Locutus as a back-end (perhaps bundling Locutus), and [web applications](#web-application) that are distributed over Locutus and run in a web browser.
 
 ## Container Contract
 
@@ -82,3 +82,5 @@ Similar to a [web application](#web-application) except designed to be a reusabl
 Like applications, components are made available through the [web proxy](#web-proxy), similar to how JavaScript libraries are distributed over a [CDN](https://cdnjs.com/). They can be imported by an application using the HTML `<script>` tag.
 
 ## Web Proxy
+
+Part of the Locutus software, listens for HTTP connections from a local browser, retrieves a [web application](web-application) from Locutus based on its [contract instance ID](#contract-instance-id) and sends it to the browser. It then provides a websocket connection to the application allowing it to interact with the Locutus network.
