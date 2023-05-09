@@ -5,4 +5,4 @@
 # Pages ingested by freenet.org
 
 * [[News]]
-* [[Faq]]
+* [[Frequently Asked Questions]]
