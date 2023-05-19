@@ -1,21 +1,31 @@
 # What is Freenet?
 
-Freenet is a non-profit organization founded in 2001. It aims to develop and spread technological solutions that promote open and democratic information distribution over the Internet and future electronic communication networks. It ensures the free and unrestricted exchange of all forms of intellectual, scientific, literary, social, artistic, creative, human rights, and cultural expressions, without any interference from state, private, or special interests.
+Freenet is a non-profit initiative dedicated to the development and propagation of technologies for open and democratic information distribution over the Internet. It advocates for unrestricted exchange of intellectual, scientific, literary, social, artistic, creative, human rights, and cultural expressions, free from interference by state, private, or special interests
 
 # What is the project's history?
 
-Freenet originated from a student project by Ian Clarke at the University of Edinburgh in 1999. The software Clarke created, known as "Fred," was designed as a decentralized information storage and retrieval system. The system provides internet anonymity by storing encrypted content snippets on user computers and connecting through intermediate computers, which pass on content requests without knowing the full file contents. This design allows users to publish or retrieve information anonymously.
+Freenet began as a student project by Ian Clarke at the University of Edinburgh in 1999. Clarke developed "Fred," a decentralized system for information storage and retrieval, offering users the ability to publish or retrieve information anonymously. 
 
-In 2019, Ian Clarke began work on a sequel to Fred, called "Locutus." This new project represents a ground-up redesign that takes into account the very different internet environment that exists today, along with many lessons learned from the development and operation of Fred. In 2023 Clarke announced that Fred would be spun-out into a separate project run by its maintainers, leaving Clarke and the non-profit organization to focus on Locutus, which would be subsequently known as "Freenet 2023" or just "Freenet."
+In 2019, Clarke began work on a successor to Fred, called "Locutus." This project, a redesign from the ground up, incorporated lessons learned from Fred's development and operation, and adapted to today's challenges. In 2023, Clarke announced the separation of Fred into its own project, allowing him and the non-profit to focus on Locutus, re-branded as "Freenet 2023" or simply "Freenet."​
 
 # How are Locutus and Fred different?
 
 Locutus and Fred have several key differences:
 
-* Functionality: While Fred can be likened to a decentralized hard disk, Locutus not only stores data but also performs computations, making it akin to a fully decentralized computer.
+* Functionality: Fred is analogous to a decentralized hard drive, while Locutus is analogous to a full decentralized computer.
 
-* Real-time Interaction: Locutus introduces a subscription model for data. Users can subscribe to specific data and receive immediate notifications when changes occur. This feature enables the development of real-time interactive systems, such as messaging and social networking platforms, which were not inherently supported in Freenet.
+* Real-time Interaction: In Locutus users can subscribe to data and be notified immediately if it changes. This is essential for systems like instant messaging or group chat.
 
-* Programming Language: Unlike Fred, which was developed in Java, Locutus is implemented in Rust. This shift in programming language brings about performance improvements and increased safety due to Rust's memory management features.
+* Programming Language: Unlike Fred, which was developed in Java, Locutus is implemented in Rust. This allows Locutus to be much more efficient, while integrating better into a wide variety of platforms (Windows, Mac, Android, MacOS, etc).
 
-* Anonymity: Fred was designed with a strong focus on anonymity, providing it by default. In contrast, Locutus does not offer built-in anonymity. However, it is designed in such a way that anonymizing systems can be layered on top of it if desired.
+* Transparent: Locutus is a drop-in replacement for the world wide web, and will be just as easy to use
+
+* Anonymity: Fred was designed with a strong focus on anonymity. In contrast, Locutus does not offer built-in anonymity, but it is designed to allow anonymizing systems to be layered on top if required.
+
+# What is Freenet 2023 or Locutus?
+
+Freenet 2023, also known as Locutus, is a fully decentralized, peer-to-peer network and a drop-in replacement for the world wide web. It operates as a global shared computer, providing a platform for sophisticated decentralized software systems. Locutus allows developers to create decentralized alternatives to centralized services, including messaging, social media, email, and e-commerce. It's designed for simplicity and flexibility and can be used seamlessly through your web browser. The platform's user-friendly decentralized applications are scalable, interoperable, and secured with cryptography.
+
+# What are the key components of Freenet's architecture?
+
+Delegates, contracts, and user interfaces (UIs) each serve distinct roles in the Freenet ecosystem. Contracts control public data, or "shared state". Delegates act as the user's agent and can store private data on the user's behalf, while UIs provide an interface between these and the user through a web browser. See the [user manual](https://docs.freenet.org/components.html) for more detail.
