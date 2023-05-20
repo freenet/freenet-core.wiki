@@ -32,4 +32,4 @@ Delegates, contracts, and user interfaces (UIs) each serve distinct roles in the
 
 # What is the status of Freenet 2023?
 
-We are working towards an initial prototype, see our [roadmap](https://freenet.org/dev) for details.
+As of May 2023 we are working towards an initial prototype, see our [roadmap](https://freenet.org/dev) for details.
