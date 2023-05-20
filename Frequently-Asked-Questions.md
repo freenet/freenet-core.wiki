@@ -26,6 +26,10 @@ Locutus and Fred have several key differences:
 
 Freenet 2023, also known as Locutus, is a fully decentralized, peer-to-peer network and a drop-in replacement for the world wide web. It operates as a global shared computer, providing a platform for sophisticated decentralized software systems. Locutus allows developers to create decentralized alternatives to centralized services, including messaging, social media, email, and e-commerce. It's designed for simplicity and flexibility and can be used seamlessly through your web browser. The platform's user-friendly decentralized applications are scalable, interoperable, and secured with cryptography.
 
-# What are the key components of Freenet's architecture?
+# What are the key components of Freenet 2023's architecture?
 
 Delegates, contracts, and user interfaces (UIs) each serve distinct roles in the Freenet ecosystem. Contracts control public data, or "shared state". Delegates act as the user's agent and can store private data on the user's behalf, while UIs provide an interface between these and the user through a web browser. See the [user manual](https://docs.freenet.org/components.html) for more detail.
+
+# What is the status of Freenet 2023?
+
+We are working towards an initial prototype, see our [roadmap](https://freenet.org/dev) for details.
