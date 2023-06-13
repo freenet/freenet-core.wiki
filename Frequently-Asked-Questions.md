@@ -6,7 +6,7 @@ Freenet is a non-profit initiative dedicated to the development and propagation 
 
 Freenet began as a student project by Ian Clarke at the University of Edinburgh in 1999. Clarke developed "Fred," a decentralized system for information storage and retrieval, offering users the ability to publish or retrieve information anonymously. 
 
-In 2019, Clarke began work on a successor to Fred, called "Locutus." This project, a redesign from the ground up, incorporated lessons learned from Fred's development and operation, and adapted to today's challenges. In 2023, Clarke announced the separation of Fred into its own project, allowing him and the non-profit to focus on Locutus, re-branded as "Freenet 2023" or simply "Freenet."​
+In 2019, Clarke began work on a successor to Fred, called "Locutus." This project, a redesign from the ground up, incorporated lessons learned from Fred's development and operation, and adapted to today's challenges. In 2023, Clarke announced the separation of Fred into its own project, while Locutus is re-branded as "Freenet 2023" or simply "Freenet."​
 
 # How are Locutus and Fred different?
 
