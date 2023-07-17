@@ -30,6 +30,12 @@ Freenet 2023, also known as Locutus, is a fully decentralized, peer-to-peer netw
 
 Delegates, contracts, and user interfaces (UIs) each serve distinct roles in the Freenet ecosystem. Contracts control public data, or "shared state". Delegates act as the user's agent and can store private data on the user's behalf, while UIs provide an interface between these and the user through a web browser. See the [user manual](https://docs.freenet.org/components.html) for more detail.
 
+# Who is behind Freenet?
+
+The Freenet project was started by Ian Clarke in 1999, it grew out of his undergraduate [paper](https://cs.baylor.edu/~donahoo/classes/5321/papers/C99.pdf) "A Distributed Decentralized Information Storage and Retrieval System." The Freenet Project non-profit organization was started in 2001 by Ian Clarke, Steven Starr, Oskar Sandberg, Scott Miller, Brandon Wiley, and Adam Langley.
+
+In 2023 the Freenet Project Inc board of directors consists of Ian Clarke, Steven Starr, and Michael Grube. Along with Ian, the development team consists of Nacho Duart and Hector Alberto Santos Rodriguez.
+
 # What is the status of Freenet 2023?
 
 As of May 2023 we are working towards an initial prototype, see our [roadmap](https://freenet.org/dev) for details. You can [experiment](https://docs.freenet.org/tutorial.html) with building a decentralized app to test on your own computer but the peer-to-peer network will not be established until the initial prototype is ready.
