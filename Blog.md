@@ -1,1 +1,0 @@
-* [How to Build Decentralized Software on Freenet](blog-how-to.md)
