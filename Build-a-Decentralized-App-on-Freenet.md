@@ -1,6 +1,6 @@
-# What is Locutus? 
+# What is Freenet? 
 
-The heart of Locutus is a global, decentralized key-value store. The values in the store are arbitrary blocks of data, called the contract's "state." The keys are cryptographic contracts that specify what state is permissible and how the
+The heart of Freenet is a global, decentralized key-value store. The values in the store are arbitrary blocks of data, called the contract's "state." The keys are cryptographic contracts that specify what state is permissible and how the
 state can be modified over time.
 
 Locutus is a true peer-to-peer network, data is stored in a distributed fashion across all the peers participating in the network.
