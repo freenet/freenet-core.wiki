@@ -7,4 +7,3 @@
 * [[Intro]]
 * [[News]]
 * [[Frequently Asked Questions]]
-* [[Blog]]
