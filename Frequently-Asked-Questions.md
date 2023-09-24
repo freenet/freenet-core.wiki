@@ -20,7 +20,7 @@ The previous and current versions of Freenet have several key differences:
 
 * Transparency: The current version is a drop-in replacement for the world wide web and is just as easy to use.
 
-* Anonymity: While the previous version was designed with a focus on anonymity, the current version does not offer built-in anonymity but allows for anonymizing systems to be layered on top if required.
+* Anonymity: While the previous version was designed with a focus on anonymity, the current version does not offer built-in anonymity but allows for a choice of anonymizing systems to be layered on top.
 
 # What is Freenet?
 
