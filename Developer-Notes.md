@@ -1,6 +1,4 @@
-## Github Actions
-
-### Github Issues <--> Pivotal Tracker sync
+## Github Issues and Pivotal Tracker
 
 Github Issues is a "catch all" for bugs, questions, and feature requests from users. [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2477110) is for what Freenet's paid developers are working on - so it includes time tracking, forecasting, etc.
 
