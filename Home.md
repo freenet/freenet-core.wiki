@@ -1,6 +1,6 @@
-* [[Architecture]]
-* [[Applications]]
-* [[Videos]]
+# General Documentation
+
+* [[Developer Notes]]
 
 # Pages ingested by freenet.org
 
