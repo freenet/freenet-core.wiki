@@ -43,3 +43,19 @@ As of September 2023, we are working towards an initial prototype; see our [road
 # Can I follow Freenet on social media?
 
 Yes, you can follow [@FreenetOrg](https://twitter.com/freenetorg) on Twitter/X or discuss [r/freenet](https://www.reddit.com/r/Freenet/) on Reddit.
+
+# How do I donate to support Freenet development?
+
+## Donate via PayPal or Credit Card
+
+[![Donate with PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/donate?hosted_button_id=EQ9E7DPHB6ETY)
+
+## Donate via Cryptocurrency
+
+Freenet is **not** a cryptocurrency, but we do accept cryptocurrency donations. For donations over $5,000 please contact us before sending. For smaller donations, please use the following wallets:
+
+| Cryptocurrency | Address                                      |
+| -------------- | ------------------------------------------- |
+| Bitcoin        | `3M3fbA7RDYdvYeaoR69cDCtVJqEodo9vth`         |
+| Zcash          | `t1VHw1PHgzvMqEEd31ZBt3Vyy2UrG4J8utB`         |
+| Ethereum       | `0x79158A5Dbd9C0737CB27411817BD2759f5b9a9Ae` |
