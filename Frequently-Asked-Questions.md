@@ -39,3 +39,7 @@ In 2023, the Freenet Project Inc board of directors consists of Ian Clarke, Stev
 # What is the status of Freenet?
 
 As of September 2023, we are working towards an initial prototype; see our [roadmap](https://freenet.org/dev) for details. You can [experiment](https://docs.freenet.org/tutorial.html) with building a decentralized app to test on your own computer, but the peer-to-peer network will not be established until the initial prototype is ready.
+
+# Can I follow Freenet on social media?
+
+Yes, you can follow [@FreenetOrg](https://twitter.com/freenetorg) on Twitter/X or discuss [r/freenet](https://www.reddit.com/r/Freenet/) on Reddit.
