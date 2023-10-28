@@ -44,9 +44,7 @@ As of September 2023, we are working towards an initial prototype; see our [road
 
 Yes, you can follow [@FreenetOrg](https://twitter.com/freenetorg) on Twitter/X or discuss [r/freenet](https://www.reddit.com/r/Freenet/) on Reddit.
 
-# How do I donate to support Freenet development?
-
-### Support Our Work
+# How can I financially support Freenet development?
 
 #### Donate via PayPal or Credit Card
 
