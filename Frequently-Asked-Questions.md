@@ -54,6 +54,25 @@ Yes, you can follow [@FreenetOrg](https://twitter.com/freenetorg) on Twitter/X o
 
 Freenet is **not** a cryptocurrency, but we do accept cryptocurrency donations. For donations over $5,000 please contact us before sending. For smaller donations, please use the following wallets:
 
-- Bitcoin: `3M3fbA7RDYdvYeaoR69cDCtVJqEodo9vth`
-- Zcash: `t1VHw1PHgzvMqEEd31ZBt3Vyy2UrG4J8utB`
-- Ethereum: `0x79158A5Dbd9C0737CB27411817BD2759f5b9a9Ae`
+<table>
+    <thead>
+        <tr>
+            <th>Cryptocurrency</th>
+            <th>Address</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Bitcoin</td>
+            <td><input type="text" readonly value="3M3fbA7RDYdvYeaoR69cDCtVJqEodo9vth" onclick="this.select();" /></td>
+        </tr>
+        <tr>
+            <td>Zcash</td>
+            <td><input type="text" readonly value="t1VHw1PHgzvMqEEd31ZBt3Vyy2UrG4J8utB" onclick="this.select();" /></td>
+        </tr>
+        <tr>
+            <td>Ethereum</td>
+            <td><input type="text" readonly value="0x79158A5Dbd9C0737CB27411817BD2759f5b9a9Ae" onclick="this.select();" /></td>
+        </tr>
+    </tbody>
+</table>
