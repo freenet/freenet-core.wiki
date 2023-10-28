@@ -1,6 +1,6 @@
 # What is Freenet?
 
-Freenet is a non-profit initiative dedicated to the development and propagation of technologies for open and democratic information distribution over the Internet. It advocates for unrestricted exchange of intellectual, scientific, literary, social, artistic, creative, human rights, and cultural expressions, free from interference by state, private, or special interests.
+Freenet is a fully decentralized, peer-to-peer network and a drop-in replacement for the world wide web. It operates as a global shared computer, providing a platform for sophisticated decentralized software systems. Freenet allows developers to create decentralized alternatives to centralized services, including messaging, social media, email, and e-commerce. It's designed for simplicity and flexibility and can be used seamlessly through your web browser. The platform's user-friendly decentralized applications are scalable, interoperable, and secured with cryptography.
 
 # What is the project's history?
 
@@ -22,10 +22,6 @@ The previous and current versions of Freenet have several key differences:
 
 * Anonymity: While the previous version was designed with a focus on anonymity, the current version does not offer built-in anonymity but allows for a choice of anonymizing systems to be layered on top.
 
-# What is Freenet?
-
-Freenet is a fully decentralized, peer-to-peer network and a drop-in replacement for the world wide web. It operates as a global shared computer, providing a platform for sophisticated decentralized software systems. Freenet allows developers to create decentralized alternatives to centralized services, including messaging, social media, email, and e-commerce. It's designed for simplicity and flexibility and can be used seamlessly through your web browser. The platform's user-friendly decentralized applications are scalable, interoperable, and secured with cryptography.
-
 # What are the key components of Freenet's architecture?
 
 Delegates, contracts, and user interfaces (UIs) each serve distinct roles in the Freenet ecosystem. Contracts control public data, or "shared state." Delegates act as the user's agent and can store private data on the user's behalf, while UIs provide an interface between these and the user through a web browser. See the [user manual](https://docs.freenet.org/components/overview.html) for more detail.
@@ -46,13 +42,15 @@ Yes, you can follow [@FreenetOrg](https://twitter.com/freenetorg) on Twitter/X o
 
 # How can I financially support Freenet development?
 
+Founded in 2001, Freenet is a 501c3 non-profit organization dedicated to the development and propagation of technologies for open and democratic information distribution over the Internet. We advocate for unrestricted exchange of intellectual, scientific, literary, social, artistic, creative, human rights, and cultural expressions, free from interference by state, private, or special interests.
+
 #### Donate via PayPal or Credit Card
 
 [![Donate with PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/donate?hosted_button_id=EQ9E7DPHB6ETY)
 
 #### Donate via Cryptocurrency
 
-Freenet is **not** a cryptocurrency, but we do accept cryptocurrency donations. For donations over $5,000 please contact us before sending. For smaller donations, please use the following wallets:
+Freenet is **not** a cryptocurrency, but we do accept cryptocurrency donations. For large donations (over $5,000) please contact us before sending. For smaller donations, please use the following wallets:
 
 <table>
     <thead>
