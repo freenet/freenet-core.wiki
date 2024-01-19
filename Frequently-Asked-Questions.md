@@ -28,7 +28,7 @@ Delegates, contracts, and user interfaces (UIs) each serve distinct roles in the
 
 # Who is behind Freenet?
 
-Freenet was started by Ian Clarke in 1999 and grew out of his undergraduate [paper](https://cs.baylor.edu/~donahoo/classes/5321/papers/C99.pdf) "A Distributed Decentralized Information Storage and Retrieval System." The Freenet Project non-profit organization was established in 2001.
+Freenet was started by Ian Clarke in 1999 and grew out of his undergraduate [paper](https://cs.baylor.edu/~donahoo/classes/5321/papers/C99.pdf) "A Distributed Decentralized Information Storage and Retrieval System." The Freenet Project non-profit organization was established in 2001 by Ian Clarke and Steven Starr.
 
 In 2023, the Freenet Project Inc board of directors consists of Ian Clarke, Steven Starr, and Michael Grube, with Ian serving as President and Steven as Chief Strategy Officer. Along with Ian, the development team consists of Nacho Duart and Hector Alberto Santos Rodriguez. 
 
