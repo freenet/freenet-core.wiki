@@ -28,13 +28,15 @@ Delegates, contracts, and user interfaces (UIs) each serve distinct roles in the
 
 # Who is behind Freenet?
 
-Freenet was started by Ian Clarke in 1999 and grew out of his undergraduate [paper](https://cs.baylor.edu/~donahoo/classes/5321/papers/C99.pdf) "A Distributed Decentralized Information Storage and Retrieval System." The Freenet Project non-profit organization was established in 2001 by Ian Clarke and Steven Starr.
+Freenet was started by Ian Clarke in 1999 and grew out of his undergraduate [paper](https://cs.baylor.edu/~donahoo/classes/5321/papers/C99.pdf) "A Distributed Decentralized Information Storage and Retrieval System." 
 
-In 2023, the Freenet Project Inc board of directors consists of Ian Clarke, Steven Starr, and Michael Grube, with Ian serving as President and Steven as Chief Strategy Officer. Along with Ian, the development team consists of Nacho Duart and Hector Alberto Santos Rodriguez. 
+To further the goals of the project, Ian Clarke and Steven Starr co-founded The Freenet 501c3 non-profit in 2001.
+
+In 2024, the Freenet non-profit board of directors consists of Ian Clarke, Steven Starr, and Michael Grube, with Ian serving as President and Steven as Chief Strategy Officer. Along with Ian, the development team consists of Nacho Duart and Hector Alberto Santos Rodriguez. 
 
 # What is the status of Freenet?
 
-As of September 2023, we are working towards an initial prototype; see our [roadmap](https://freenet.org/dev) for details. You can [experiment](https://docs.freenet.org/tutorial.html) with building a decentralized app to test on your own computer, but the peer-to-peer network will not be established until the initial prototype is ready.
+As of February 2024, we are just weeks away from getting the network up; see our [roadmap](https://freenet.org/dev) for details. In the meantime you can already [experiment](https://docs.freenet.org/tutorial.html) with building a decentralized app to test on your own computer.
 
 # Can I follow Freenet on social media?
 
