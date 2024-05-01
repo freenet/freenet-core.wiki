@@ -14,7 +14,7 @@ Freenet is a global key-value store that relies on [small world routing](https:/
 
 These webassembly keys are also known as [contracts](https://docs.freenet.org/components/contracts.html), and the values are also known as the contract's **state**.
 
-Like the world wide web, most people will interact with Freenet through their web browser. Freenet provides a [local HTTP proxy](https://docs.freenet.org/components/ui.html) that allows data such as a [single-page application](https://en.wikipedia.org/wiki/Single-page_application) to be downloaded to a web browser. This application can then connect to the Freenet peer through a [websocket](https://en.wikipedia.org/wiki/WebSocket) connection and through this interact with the Freenet network, including creating, reading, and modifying contracts and their state.
+Like the web, most people will interact with Freenet through their web browser. Freenet provides a local [HTTP proxy](https://docs.freenet.org/components/ui.html) that allows data such as a [single-page application](https://en.wikipedia.org/wiki/Single-page_application) to be downloaded to a web browser. This application can then connect to the Freenet peer through a [websocket](https://en.wikipedia.org/wiki/WebSocket) connection and through this interact with the Freenet network, including creating, reading, and modifying contracts and their state.
 
 For a much more detailed explanation please see our [user manual](https://docs.freenet.org/introduction.html).
 
