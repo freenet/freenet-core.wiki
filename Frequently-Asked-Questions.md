@@ -4,7 +4,7 @@ Freenet is a fully decentralized, peer-to-peer network and a drop-in replacement
 
 # How does Freenet work?
 
-Freenet is a global key-value store that relies on [small world routing](https://en.wikipedia.org/wiki/Small-world_routing) for decentralization and scalability. It's most distinctive feature is that keys in this key-value store are [WebAssembly](https://en.wikipedia.org/wiki/WebAssembly) code which specify:
+Freenet is a global key-value store that relies on [small world routing](https://en.wikipedia.org/wiki/Small-world_routing) for decentralization and scalability. Keys in this key-value store are [WebAssembly](https://en.wikipedia.org/wiki/WebAssembly) code which specify:
 
 * When is a value permitted under this key?
   * eg. verify that the value is cryptographically signed with a particular public key)
