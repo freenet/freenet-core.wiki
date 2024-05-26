@@ -40,9 +40,11 @@ The previous and current versions of Freenet have several key differences:
 
 # Why was Freenet rearchitected and rebranded?
 
-Over the years, significant technological advancements and increasing centralization of the web highlighted the need for a fresh approach. The original Freenet architecture, while groundbreaking, needed updates to address these modern challenges and achieve broader adoption. The rearchitecture, internally called "Locutus," was designed to be more adaptable and capable of meeting today's needs. This rebranding to Freenet 2023 signals this new direction and focus.
+In 2019, Ian began developing a successor to the original Freenet, internally named "Locutus." This redesign was a ground-up reimagining, incorporating lessons learned from the original Freenet and addressing modern challenges. The original Freenet, although groundbreaking, was built for an earlier era and struggled to meet the demands of the modern internet.
 
-The decision to rearchitect was not made lightly. It was driven by the goal of creating software that could effectively tackle the issues of centralization and offer a robust, decentralized alternative. The original maintainers continue their work under the Hyphanet name, both projects share a common heritage and aim to advance decentralized technology.
+This isn't the first time Freenet has undergone significant changes. Around 2005, we transitioned from version 0.5 to 0.7, which was a complete rewrite introducing "friend-to-friend" networking.
+
+In March 2023, the original Freenet (developed from 2005 onwards) was spun off into an independent project called "Hyphanet" under its existing maintainers. Concurrently, "Locutus" was rebranded as "Freenet," also known as "Freenet 2023," to signal this new direction and focus. The rearchitected Freenet is faster, more flexible, and better equipped to offer a robust, decentralized alternative to the increasingly centralized web.
 
 # What are the key components of Freenet's architecture?
 
