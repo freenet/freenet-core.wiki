@@ -42,7 +42,7 @@ The previous and current versions of Freenet have several key differences:
 
 Over the years, significant technological advancements and increasing centralization of the web highlighted the need for a fresh approach. The original Freenet architecture, while groundbreaking, needed updates to address these modern challenges and achieve broader adoption. The rearchitecture, internally called "Locutus," was designed to be more adaptable and capable of meeting today's needs. This rebranding to Freenet 2023 signals this new direction and focus.
 
-The decision to rearchitect was not made lightly. It was driven by the goal of creating software that could effectively tackle the issues of centralization and offer a robust, decentralized alternative. While some of the original maintainers chose to continue their work under the Hyphanet name, both projects share a common heritage and aim to advance decentralized technology.
+The decision to rearchitect was not made lightly. It was driven by the goal of creating software that could effectively tackle the issues of centralization and offer a robust, decentralized alternative. The original maintainers continue their work under the Hyphanet name, both projects share a common heritage and aim to advance decentralized technology.
 
 # What are the key components of Freenet's architecture?
 
