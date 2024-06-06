@@ -60,7 +60,11 @@ In 2024, the Freenet non-profit board of directors consists of Ian Clarke, Steve
 
 # What is the status of Freenet?
 
-As of May 2024, we are very close to getting the network up; see our [blog](https://freenet.org/blog) for regular status updates. In the meantime you can already [experiment](https://docs.freenet.org/tutorial.html) with building a decentralized app to test on your own computer.
+As of June 2024, we are very close to getting the network up; see our [blog](https://freenet.org/blog) for regular status updates. In the meantime you can already [experiment](https://docs.freenet.org/tutorial.html) with building a decentralized app to test on your own computer.
+
+# Can anyone use Freenet?
+
+While Freenet is designed to be accessible to most users, approximately 10-20% of users might experience connectivity issues due to being behind symmetric NATs or restrictive firewalls. These network configurations, often implemented by ISPs, can prevent direct peer-to-peer connections, which are essential for Freenet's decentralized network. Users behind such configurations might also face difficulties with other applications requiring low-latency connections, such as multiplayer games and VoIP services. We recommend choosing ISPs that offer less restrictive NAT configurations to ensure a better overall internet experience and seamless use of Freenet.
 
 # Can I follow Freenet on social media?
 
