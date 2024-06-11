@@ -40,7 +40,7 @@ The previous and current versions of Freenet have several key differences:
 
 # Why was Freenet rearchitected and rebranded?
 
-In 2019, Ian began developing a successor to the original Freenet, internally named "Locutus." This redesign was a ground-up reimagining, incorporating lessons learned from the original Freenet and addressing modern challenges. The original Freenet, although groundbreaking, was built for an earlier era and struggled to meet the demands of the modern internet.
+In 2019, Ian began developing a successor to the original Freenet, internally named "Locutus." This redesign was a ground-up reimagining, incorporating lessons learned from the original Freenet and addressing modern challenges. The original Freenet, although groundbreaking, was built for an earlier era.
 
 This isn't the first time Freenet has undergone significant changes. Around 2005, we transitioned from version 0.5 to 0.7, which was a complete rewrite introducing "friend-to-friend" networking.
 
