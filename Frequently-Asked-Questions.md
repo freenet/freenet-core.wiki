@@ -46,6 +46,8 @@ This isn't the first time Freenet has undergone significant changes. Around 2005
 
 In March 2023, the original Freenet (developed from 2005 onwards) was spun off into an independent project called "Hyphanet" under its existing maintainers. Concurrently, "Locutus" was rebranded as "Freenet," also known as "Freenet 2023," to signal this new direction and focus. The rearchitected Freenet is faster, more flexible, and better equipped to offer a robust, decentralized alternative to the increasingly centralized web.
 
+It is important to note that the maintainers of the original Freenet did not agree with the decision to rearchitect and rebrand. However, as the architect of the Freenet Project, and after over a year of debate, Ian felt this was the only path forward to ensure the project's continued relevance and success in a world very different than when he designed the previous architecture.
+
 # What are the key components of Freenet's architecture?
 
 Delegates, contracts, and user interfaces (UIs) each serve distinct roles in the Freenet ecosystem. Contracts control public data, or "shared state." Delegates act as the user's agent and can store private data on the user's behalf, while UIs provide an interface between these and the user through a web browser. See the [user manual](https://docs.freenet.org/components/overview.html) for more detail.
