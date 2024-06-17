@@ -38,6 +38,10 @@ The previous and current versions of Freenet have several key differences:
 
 * Anonymity: While the previous version was designed with a focus on anonymity, the current version does not offer built-in anonymity but allows for a choice of anonymizing systems to be layered on top.
 
+# Will the new Freenet be backwards compatible with the old Freenet?
+
+No, the new Freenet is a fundamental redesign making backwards compatibility impractical.
+
 # Why was Freenet rearchitected and rebranded?
 
 In 2019, Ian began developing a successor to the original Freenet, internally named "Locutus." This redesign was a ground-up reimagining, incorporating lessons learned from the original Freenet and addressing modern challenges. The original Freenet, although groundbreaking, was built for an earlier era.
