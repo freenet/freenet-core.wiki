@@ -1,4 +1,3 @@
-```markdown
 # Developer Notes: Freenet Gateway on Vega
 
 ## Gateway Status
