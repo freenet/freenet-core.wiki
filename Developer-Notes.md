@@ -32,3 +32,17 @@ To check the logs for the gateway service:
 ```bash
 sudo journalctl -u freenet-gateway.service -f
 ```
+
+## Running Locally
+To run locally and connect to the gateway from the main branch, use the following steps:
+
+1. Install the core crate:
+   ```bash
+   cd crates/core && cargo install --path .
+   ```
+2. Start the Freenet process with logging enabled:
+   ```bash
+   RUST_LOG=info,freenet=debug,freenet-stdlib=debug freenet
+   ```
+
+**Note:** The process will attempt to connect to both gateways. Since one of the gateways is not up yet, you are likely to encounter some connection failures.
