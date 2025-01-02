@@ -1,5 +1,34 @@
-## Github Issues and Pivotal Tracker
+```markdown
+# Developer Notes: Freenet Gateway on Vega
 
-Github Issues is a "catch all" for bugs, questions, and feature requests from users. [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2477110) is for what Freenet's paid developers are working on - so it includes time tracking, forecasting, etc.
+## Gateway Status
+The gateway is operational on Vega but has some issues when disconnecting and attempting to reconnect.
 
-Adding a "planned" label to a Github Issue will trigger a [Github Action](https://github.com/freenet/freenet-core/blob/main/.github/workflows/pt_sync.yml) that will copy the issue to Pivotal Tracker as a story, however stories can also be created in PT directly without a corresponding Github Issue.
+## Systemd Service
+A `systemd` service has been configured to manage the gateway.
+
+## Updating the Gateway
+To update the gateway, follow these steps:
+
+1. Navigate to the Freenet core directory:
+   ```bash
+   cd /home/freenet/freenet/freenet-core
+   ```
+2. Pull the latest changes or switch branches:
+   ```bash
+   git pull
+   ```
+3. Build the core crate in release mode:
+   ```bash
+   cd crates/core && cargo build --release
+   ```
+4. Restart the systemd service:
+   ```bash
+   sudo systemctl restart freenet-gateway.service
+   ```
+
+## Viewing Logs
+To check the logs for the gateway service:
+```bash
+sudo journalctl -u freenet-gateway.service -f
+```
