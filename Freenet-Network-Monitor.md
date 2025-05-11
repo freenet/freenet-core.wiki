@@ -4,24 +4,6 @@
 
 To effectively use the network monitor for debugging and observing network operations, you need to start two main components: the metrics server and the network monitor UI.
 
-### Prerequisites
-Whle the last changes are not yet merged into the main branch, you can still use the network monitor with the latest changes from the `add-update-op-to-network-monitor` branch.
-
-To compile the freenet binary with the latest changes, follow these steps:
-1.  Checkout to the `add-update-op-to-network-monitor` branch:
-    ```bash
-    git checkout add-update-op-to-network-monitor
-    ```
-2.  Updated the fdev cargo.toml to compile the freenet from the local path:
-    ```toml
-    freenet = { path = "../core"}
-    ```
-3.  Build the project:
-    ```bash
-    cargo build --path crates/core
-    cargo build --path crates/fdev
-    ```
-
 ### Start Metrics Server
 
 *Instructions on how to start the metrics server.*
