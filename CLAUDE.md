@@ -10,21 +10,36 @@ This wiki tracks debugging efforts across the Freenet project ecosystem (freenet
 
 ## Structure
 
-### 1. Debugging Log (`Debugging-Log.md`)
-This is the chronological record of ALL debugging activities. Each entry should contain:
+### 1. Main Debugging Log (`Debugging-Log.md`)
+Contains:
+- **Active Hypotheses** - All current theories under investigation
+- **Current Week's Entries** - Recent debugging activities (last 7 days)
+- Links to archived weeks
+
+Each entry should contain:
 - Date/time and unique ID (format: `YYYY-MM-DD-NNN`)
 - What was tested (exact commands/configuration)
 - What happened (results, errors, success/failure)
 - NO interpretations or theories in the log entries
 
-### 2. Active Hypotheses Section
-Located at the top of `Debugging-Log.md`. Each hypothesis:
+### 2. Weekly Archives (`Debugging-Log-YYYY-WNN.md`)
+- Entries older than 7 days are moved to weekly archive pages
+- Named by ISO week number (e.g., `Debugging-Log-2025-W34.md`)
+- Linked from the Archive index page
+
+### 3. Active Hypotheses Section
+Located at the top of main `Debugging-Log.md`. Each hypothesis:
 - Has a clear theory about what's causing an issue
 - Links to relevant log entries as evidence
 - Distinguishes "Evidence For" from "Evidence Against"
 - Proposes a specific test to confirm/deny
 
-### 3. Entry Template (`Debugging-Entry-Template.md`)
+### 4. Archive Index (`Debugging-Archive.md`)
+- Index of all weekly archive pages
+- Organized by year and month
+- Quick navigation to historical entries
+
+### 5. Entry Template (`Debugging-Entry-Template.md`)
 Use this template when adding new entries to ensure consistency.
 
 ## When Adding New Debugging Information
@@ -66,8 +81,9 @@ If this test relates to a theory about causation:
    - Specify machine/network setup
 
 3. **Preserve chronological order**
-   - Add new entries at the top of the log section
+   - Add new entries at the top of the current week section
    - Use sequential numbering for same-day entries
+   - Move entries to weekly archives after 7 days
 
 4. **Cross-reference related work**
    - Link between hypotheses and log entries
